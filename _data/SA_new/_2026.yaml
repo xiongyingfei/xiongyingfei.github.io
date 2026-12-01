@@ -264,6 +264,25 @@ lectures:
   - title: "程序的资源消耗分析"
     link: 程序的资源消耗分析.pdf
 
+- date: 2026/12/01
+  slides:
+  - title: "符号抽象"
+    link: slides15_symbolic_abstraction.pdf
+  assignment:
+    descriptions:
+    - text: |
+        <p>考虑下面函数（不考虑整数溢出）。</p>
+        <pre><code>int abs(int x, int y) {
+            if (x &gt; y) return x - y;
+            else return y - x;
+        }</code></pre>
+        <p>假设抽象域是 {⊥, 正零, 负, 槑}。请给出一个可能的符号抽象执行过程，给出 <code>result</code> 如何一步步从 子<sub>⊥</sub> 演变为最佳抽象，并给出每一步的反例。</p>
+        <table>
+          <thead><tr><th>Result</th><th>反例</th></tr></thead>
+          <tbody><tr><td>子<sub>⊥</sub></td><td>…</td></tr><tr><td>…</td><td>…</td></tr></tbody>
+        </table>
+    due: 2026/12/08 上课前
+
 # 教学计划来自 schedule2026.xlsx（Sheet1!A2:C25）。
 # 计划与已发布讲义分开，只有实际提供的课件才加入 lectures。
 schedule:
