@@ -281,7 +281,7 @@ lectures:
           <thead><tr><th>Result</th><th>反例</th></tr></thead>
           <tbody><tr><td>子<sub>⊥</sub></td><td>…</td></tr><tr><td>…</td><td>…</td></tr></tbody>
         </table>
-    due: 2026/12/08 上课前
+    due: 2026/12/15 上课前
 
 # 教学计划来自 schedule2026.xlsx（Sheet1!A2:C25）。
 # 计划与已发布讲义分开，只有实际提供的课件才加入 lectures。
