@@ -268,6 +268,11 @@ lectures:
   slides:
   - title: "符号抽象"
     link: slides15_symbolic_abstraction.pdf
+
+- date: 2026/12/08
+  slides:
+  - title: "符号抽象（续）"
+    link: slides15_symbolic_abstraction.pdf
   assignment:
     descriptions:
     - text: |
@@ -282,11 +287,6 @@ lectures:
           <tbody><tr><td>子<sub>⊥</sub></td><td>…</td></tr><tr><td>…</td><td>…</td></tr></tbody>
         </table>
     due: 2026/12/15 上课前
-
-- date: 2026/12/08
-  slides:
-  - title: "符号抽象（续）"
-    link: slides15_symbolic_abstraction.pdf
 
 # 教学计划来自 schedule2026.xlsx（Sheet1!A2:C25）。
 # 计划与已发布讲义分开，只有实际提供的课件才加入 lectures。
