@@ -288,6 +288,28 @@ lectures:
         </table>
     due: 2026/12/15 上课前
 
+- date: 2026/12/10
+  slides:
+  - title: "关系型抽象域"
+    link: slides16_relational_abstraction.pdf
+  - title: "程序合成"
+    link: slides17_program_synthesis.pdf
+  assignment:
+    descriptions:
+    - text: |
+        <p>在 Interproc 中构造一个程序，使得：</p>
+        <ul>
+          <li>八边形抽象的结果精度 &gt; 区间抽象的结果精度。</li>
+          <li>最理想的结果精度 &gt; 八边形抽象的结果精度。</li>
+        </ul>
+        <p>提交 Interproc 的运行截图，并解释你的结果，包括：</p>
+        <ul>
+          <li>最理想的结果精度是什么。</li>
+          <li>为什么八边形的结果不如最理想结果精确。</li>
+          <li>为什么区间抽象的结果不如八边形的结果精确。</li>
+        </ul>
+    due: 2026/12/15 上课前
+
 # 教学计划来自 schedule2026.xlsx（Sheet1!A2:C25）。
 # 计划与已发布讲义分开，只有实际提供的课件才加入 lectures。
 schedule:
