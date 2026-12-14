@@ -1,5 +1,5 @@
 {
-  "overlay_files": 980,
+  "overlay_files": 981,
   "protected_sha256": {
     "DPPL/main.htm": "14268c74a86dee63e04c7b78f82dd10f06b33a8e1616ea991c3c5d5300701eb1",
     "DPPL/2014/hu_ch11.pdf": "088279163c193433d19034dd0f44c6886ce5ca3015e87147c52584b3be20d157",
@@ -394,6 +394,8 @@
     "SA_new/2026/slides/slides13_SMT.pdf": "209d24676555b7830653835d9647f2bb8aa1186167ead07d3dc3a9788ef5cb17",
     "SA_new/2026/slides/slides14_symbolic_execution.pdf": "0766ad9fe59ab683ac947bab03c66ece08f30fa824cec36c3921746f1b11f977",
     "SA_new/2026/slides/slides15_symbolic_abstraction.pdf": "cdd76b9cf071766ff41150191f7706594a20d872acc15411bb06a479070c7e7f",
+    "SA_new/2026/slides/slides16_relational_abstraction.pdf": "19b727cd66d8bf6a10c51a3d1647c493356307904a04305b8efb41220d1c0661",
+    "SA_new/2026/slides/slides17_program_synthesis.pdf": "1761215ddbb97936d2a57e77831e4ffa630fb356112a1e038309e3dc609ae52e",
     "SA_new/2026/slides/Tai-e 介绍与入门.pdf": "4d975fdda65506a06214acc07e39e71dd6db4c085cef30d1cdbfa519280f7794",
     "SA_new/2026/slides/程序的资源消耗分析.pdf": "d3a1255c5409c99e5036ed9e6083ea0d3411cd1f05d5e06675f743a00f84b69b",
     "SA_new/2025/slides/course_project_1.pdf": "305381153e0fb8c0f7d05ab3abf794bf30c5c7f0891f5bb6efece77a7a6e34f0",
@@ -674,7 +676,7 @@
     "_data/SA_new/_2023.yaml": "3f7009442e847d614998b94eee8c03b1c1d4945def5e59f29a5501627de24516",
     "_data/SA_new/_2024.yaml": "3430dd976aae4b252b16bf78cfa634ea563091c73043b64fe241144ab70113f9",
     "_data/SA_new/_2025.yaml": "24bc1c30e219f7a757c348790237f4ff39240412bc031b93e4abd23611b2350e",
-    "_data/SA_new/_2026.yaml": "30225f7f0e2264803687a729543cfe53dfc38609c0d2f2050e629e948bcf34cf",
+    "_data/SA_new/_2026.yaml": "437577b76021aed0b3e4431323c5ac5e3cc92e11699d71a87b4e40b9e59f02d2",
     "_data/SF/_2021.yaml": "5877d33bcc42bc79d6e3dfb44b0d08d99dc13fba8768da161b7e21dd481cbf90",
     "_data/SF/_2022.yaml": "09c7c3243d875b8105256ca4ad1d6ff82f21865dda53ed2ae4903c766ca34fc2",
     "_data/SF/_2023.yaml": "441ce3033c7104c4a7f6c540581a293f7d0560e8e6694e8543df6c9041655b86",
@@ -1218,6 +1220,7 @@
     "papers/TOSEM26a.pdf",
     "papers/TOSEM26b.bib",
     "papers/TOSEM26c.bib",
+    "papers/TOSEM26c.pdf",
     "papers/TR19.bib",
     "papers/TSC16.bib",
     "papers/TSE14.bib",
@@ -1712,7 +1715,7 @@
     "theses/ZhuQihao-phd.pdf",
     "theses/ZouDaming-phd.pdf"
   ],
-  "source_commit": "f1c01933b6a5e3b7d55c06e4c41c83ceae5d5317",
+  "source_commit": "4a2de0434fd9017ff164c271cb442a726de6b0ea",
   "source_verified_remote": true,
   "managed_workflow_sha256": "2a099be1ed4234a0ea9c0bd99c05e39c628fa20fd44a4e6bb908c1919edaf012",
   "note": "Ready for reviewing a publishing commit"
