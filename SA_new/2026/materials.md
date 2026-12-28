@@ -5,9 +5,13 @@ title: 材料
 
 ## 课程项目
 
-### 命题项目（20 分）
+### 命题项目（基础 20 分，含加分最高 22 分）
 
-实现一个 Java 程序分析工具。Lab-1（A1–A5）包含数据流分析与指针分析，Lab-2（B1–B3）包含符号执行。最终得分将和 100 取较小值后折算至 20 分。
+实现一个 Java 程序分析工具。Lab-1（A1–A5）包含数据流分析与指针分析，Lab-2（B1–B2）包含符号执行。
+
+**计入总评的命题项目分数 = 含加分的原分合计 ÷ 5。** 基础满分为 100 原分，折合 20 分。A5 附加部分和 B2 选做各最多加 5 原分，各折合最多 1 分。A5 实得分若已包含附加分，合计时直接使用该实得分。含加分最高为 110 原分，折合 22 分。
+
+例如，原分合计为 100、105、110 时，分别计入总评 20、21、22 分。
 
 [实验手册与代码模板](https://github.com/Flying2019/sa-lab-handout) 提供环境配置、构建与测试、提交格式和计分说明。
 
@@ -15,17 +19,17 @@ title: 材料
 
 [Tai-e 介绍与入门](slides/Tai-e%20介绍与入门.pdf)
 
-### Lab 截止日期与分数
+### Lab 截止日期与原分
 
-| Lab | 任务 | 截止日期 | 分数 |
+| Lab | 任务 | 截止日期 | 原分 |
 | --- | --- | --- | --- |
 | [A1](https://github.com/Flying2019/sa-lab-handout/blob/main/docs/a1.md) | 过程内符号分析 | 2026/10/25 | 10 |
 | [A2](https://github.com/Flying2019/sa-lab-handout/blob/main/docs/a2.md) | 过程间符号分析 | 2026/11/01 | 10 |
 | [A3](https://github.com/Flying2019/sa-lab-handout/blob/main/docs/a3.md) | 过程内指针分析 | **(upd) 2026/11/15** | 10 |
 | [A4](https://github.com/Flying2019/sa-lab-handout/blob/main/docs/a4.md) | 上下文敏感指针分析 | 2026/11/15 | 10 |
-| [A5](https://github.com/Flying2019/sa-lab-handout/blob/main/docs/a5.md) | 符号分析与指针分析的组合 | 2026/11/22 | 20 (+5) |
+| [A5](https://github.com/Flying2019/sa-lab-handout/blob/main/docs/a5.md) | 符号分析与指针分析的组合 | 2026/11/22 | 基础 20，附加最多 5 |
 | [B1](https://github.com/Flying2019/sa-lab-handout/blob/main/docs/b1.md) | 符号执行 | **(upd) 2026/12/06** | 40 |
-| B2（选做） | 数组符号执行 | 2026/12/20 | 5 |
+| B2（选做） | 数组符号执行 | 2026/12/20 | 附加最多 5 |
 
 ### 自选项目（20 分）
 
